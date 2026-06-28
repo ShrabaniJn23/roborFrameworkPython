@@ -1,0 +1,42 @@
+# Robot Framework Configuration File
+# Defines test execution settings and defaults
+
+minloglevel: INFO
+
+# Variables from command line are not overridden
+variablescopes:
+  - __builtin__
+  - suite
+
+# Include these files/tags in reports
+outputs:
+  - output
+  - log
+  - report
+
+# Screenshots on failure (UI tests)
+screenshot: failure
+
+# Timeout for keywords
+timeout: 10 seconds
+
+# Retry failed tests
+# retry: 3
+
+# Tag documentation
+tag documentation:
+  api: API test cases
+  ui: UI test cases
+  smoke: Smoke test suite
+  regression: Regression test suite
+  get: GET request tests
+  post: POST request tests
+  put: PUT request tests
+  delete: DELETE request tests
+  patch: PATCH request tests
+  login: Login functionality tests
+  cart: Shopping cart tests
+  inventory: Inventory/product tests
+  navigation: Page navigation tests
+  sorting: Sorting functionality tests
+  validation: Data validation tests

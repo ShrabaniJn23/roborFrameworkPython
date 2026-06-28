@@ -1,0 +1,21 @@
+# Test Data for API Tests
+# JSON format for request bodies
+
+{
+  "user_creation": {
+    "name": "John Doe",
+    "email": "john@example.com",
+    "phone": "1234567890",
+    "address": "123 Test Street"
+  },
+  "user_update": {
+    "name": "Jane Doe",
+    "email": "jane@example.com",
+    "phone": "0987654321"
+  },
+  "search_params": {
+    "category": "technology",
+    "sort": "date",
+    "limit": 10
+  }
+}
